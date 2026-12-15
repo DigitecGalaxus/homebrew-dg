@@ -1,9 +1,9 @@
 class DgCliPreview < Formula
   desc "Digitec Galaxus CLI"
   homepage "https://www.galaxus.ch"
-  version "2.39.0-b.2"
-  url "https://dg-package-repositories.platform.prod.int.devinite.com/DGCLI/mac/dg-cli-2.39.0-b.2.tar.gz", :using => :curl
-  sha256 "568e8c6872be789dc37faafe104985452061257be1164bde9d7b9159158932d3"
+  version "2.39.0-b.3"
+  url "https://dg-package-repositories.platform.prod.int.devinite.com/DGCLI/mac/dg-cli-2.39.0-b.3.tar.gz", :using => :curl
+  sha256 "f1aa4768950f97e3587c10621769f3957cff27625d319861c7c9160012c312ca"
 
   depends_on "openssl@3"
 
