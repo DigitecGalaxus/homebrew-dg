@@ -2,9 +2,9 @@ class DgCli < Formula
   desc "Digitec Galaxus CLI"
   homepage "https://www.galaxus.ch"
 
-  version "2.39.0"
-  url "https://dg-package-repositories.platform.prod.int.devinite.com/DGCLI/mac/dg-cli-2.39.0.tar.gz", :using => :curl
-  sha256 "f74dd6f97602ea98612f8dd2e3b2957047252c124e78935bfb9ef90283c64f8b"
+  version "2.40.0"
+  url "https://dg-package-repositories.platform.prod.int.devinite.com/DGCLI/mac/dg-cli-2.40.0.tar.gz", :using => :curl
+  sha256 "65360de09d4c3e93a53d9c1ac8f3706f8d7b5977b7cdb635bb8206bcfcbb2476"
 
   depends_on "openssl@3"
   conflicts_with "dg-cli-preview", because: "cannot be installed at the same time as `dg-cli-preview`"
