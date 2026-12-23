@@ -1,8 +1,8 @@
 class DgIsomorphSetup < Formula
   desc "Set up the isomorph frontend monorepo on macOS"
   homepage "https://github.com/DigitecGalaxus/homebrew-dg"
-  url "https://github.com/DigitecGalaxus/homebrew-dg/releases/download/isomorph-setup-2026.12.21.124558/isomorph-setup-2026.12.21.124558.tar.gz"
-  sha256 "2c01772111af0e3572157f142a04848fe8590dcba44549e826f196492869c722"
+  url "https://github.com/DigitecGalaxus/homebrew-dg/releases/download/isomorph-setup-2026.12.23.091251/isomorph-setup-2026.12.23.091251.tar.gz"
+  sha256 "bdf335917f2ed2f5d6ccf4b6ca8607d813fd78ec2a23ec3807a652c6aee6e31b"
   license :cannot_represent
 
   depends_on arch: :arm64
